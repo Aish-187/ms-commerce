@@ -39,7 +39,7 @@ export default function Home() {
           <div className="md:w-1/2 mt-10 md:mt-0 relative">
             <div className="relative w-full aspect-[4/5] max-w-md mx-auto">
               <img
-                src="/images/hero.svg"
+                src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&h=750&fit=crop"
                 alt="Summer Collection"
                 className="absolute inset-0 w-full h-full object-cover rounded-lg shadow-2xl"
               />
