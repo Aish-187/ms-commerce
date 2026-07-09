@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import { Product } from "@/data/products";
 
 function StarRating({ rating }: { rating: number }) {
@@ -35,12 +34,10 @@ export default function ProductCard({ product }: { product: Product }) {
   return (
     <Link href={`/products/${product.id}`} className="group block">
       <div className="relative overflow-hidden rounded-lg bg-gray-light aspect-[4/5]">
-        <Image
+        <img
           src={product.image}
           alt={product.name}
-          fill
-          className="object-cover group-hover:scale-105 transition-transform duration-300"
-          sizes="(max-width: 768px) 50vw, (max-width: 1200px) 33vw, 25vw"
+          className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
         />
         {product.badge && (
           <span

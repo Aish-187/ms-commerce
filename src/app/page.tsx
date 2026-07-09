@@ -1,4 +1,3 @@
-﻿import Image from "next/image";
 import Link from "next/link";
 import ProductCard from "@/components/ProductCard";
 import { products, categories } from "@/data/products";
@@ -39,12 +38,10 @@ export default function Home() {
           </div>
           <div className="md:w-1/2 mt-10 md:mt-0 relative">
             <div className="relative w-full aspect-[4/5] max-w-md mx-auto">
-              <Image
+              <img
                 src="/images/hero.svg"
                 alt="Summer Collection"
-                fill
-                className="object-cover rounded-lg shadow-2xl"
-                priority
+                className="absolute inset-0 w-full h-full object-cover rounded-lg shadow-2xl"
               />
             </div>
           </div>
@@ -89,12 +86,10 @@ export default function Home() {
               href={`/products?category=${category.slug}`}
               className="group relative overflow-hidden rounded-lg aspect-[3/4]"
             >
-              <Image
+              <img
                 src={category.image}
                 alt={category.name}
-                fill
-                className="object-cover group-hover:scale-110 transition-transform duration-300"
-                sizes="(max-width: 768px) 50vw, 16vw"
+                className="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
               <div className="absolute bottom-4 left-4">
