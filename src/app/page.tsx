@@ -40,7 +40,7 @@ export default function Home() {
           <div className="md:w-1/2 mt-10 md:mt-0 relative">
             <div className="relative w-full aspect-[4/5] max-w-md mx-auto">
               <Image
-                src="https://placehold.co/600x750/1a3a5c/ffffff?text=Summer+Collection"
+                src="/images/hero.svg"
                 alt="Summer Collection"
                 fill
                 className="object-cover rounded-lg shadow-2xl"
